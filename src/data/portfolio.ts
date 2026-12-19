@@ -3,7 +3,7 @@ export const profile = {
   email: 'yawar1229@gmail.com',
   github: 'https://github.com/yawer-1229',
   linkedin: 'https://www.linkedin.com/in/yawer-nazir-213576250',
-  cv: '/cv.pdf?v=20261001-coursework-v2',
+  cv: '/cv.pdf?v=20261219',
 };
 
 export const publications = [
